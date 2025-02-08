@@ -10,4 +10,5 @@ Welcome to the ourgamelibrary wiki!
 - Bundler: Vite
 - Component Library: MUI Base UI
 - CSS Framework: Tailwind
-- Routing: React Hook Form (RHF)
+- Routing: TanStack Router
+- Forms: React Hook Form (RHF)
